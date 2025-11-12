@@ -1,0 +1,5 @@
+{
+  "name": "WhatsApp Appointment Booker",
+  "description": "A simple and elegant web application to book appointments by filling out a form, which then pre-fills the details into a WhatsApp message for easy sending.",
+  "requestFramePermissions": []
+}
